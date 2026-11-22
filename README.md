@@ -89,8 +89,8 @@ flowchart LR
 
 | 配置 | 说明 | 大小 |
 |---|---|---|
-| `acl4ssr-mini-ai` | ACL4SSR Online Mini_Ai（精简 + Ai平台 组） | 158 KB |
-| `acl4ssr-online-full` | ACL4SSR Online Full（与小猫同款） | 471 KB |
+| `acl4ssr-mini-ai` | ACL4SSR Online Mini_Ai（精简 + Ai平台 组） | 159 KB |
+| `acl4ssr-online-full` | ACL4SSR Online Full（与小猫同款） | 487 KB |
 | `acl4ssr-online` | ACL4SSR Online（原版 11 组） | 163 KB |
 
 ### 可复制链接
